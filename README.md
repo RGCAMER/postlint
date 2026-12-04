@@ -2,7 +2,7 @@
 
 A linter for social media posts. Run it before you publish.
 
-It checks one post against per-platform rules (TikTok, Instagram, X, YouTube) and flags things that hurt reach or get posts flagged: too many hashtags, links or phone numbers in a caption, a caption that starts with a hashtag, ALL-CAPS shouting, `!!!`, engagement-bait phrases, and length limits. Pure Python 3.9+, no dependencies.
+It checks one post against per-platform rules (TikTok, Instagram, X, YouTube) and flags things that hurt reach or get posts flagged: too many hashtags, links or phone numbers in a caption, a caption that starts with a hashtag, ALL-CAPS shouting, `!!!`, engagement-bait phrases, and length limits. Pure Python 3.10+, no dependencies.
 
 ## Run
 
