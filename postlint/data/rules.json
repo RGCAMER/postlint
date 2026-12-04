@@ -1,0 +1,7 @@
+{
+  "_note": "Defaults. Platforms change limits often, so check them and edit this file or pass --rules.",
+  "tiktok":    {"max_caption": 2200, "max_hashtags": 5,  "warn_hashtags_over": 5,  "allow_links": false, "hook_chars": 80},
+  "instagram": {"max_caption": 2200, "max_hashtags": 30, "warn_hashtags_over": 8,  "allow_links": false, "hook_chars": 125},
+  "x":         {"max_caption": 280,  "max_hashtags": 3,  "warn_hashtags_over": 2,  "allow_links": true,  "hook_chars": 100},
+  "youtube":   {"max_caption": 100,  "max_hashtags": 15, "warn_hashtags_over": 3,  "allow_links": false, "hook_chars": 60}
+}

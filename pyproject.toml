@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "postlint"
+version = "0.1.0"
+description = "Lint social media posts against per-platform rules before publishing"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+postlint = "postlint.cli:main"
+
+[tool.setuptools]
+packages = ["postlint"]
+
+[tool.setuptools.package-data]
+postlint = ["data/*.json"]
